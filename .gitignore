@@ -1,0 +1,11 @@
+build/
+.vscode/
+.DS_Store
+*.o
+engine
+benchmark
+benchmark_fast
+benchmark_pool
+benchmark_templates
+benchmark_optimized
+benchmark_jitter
